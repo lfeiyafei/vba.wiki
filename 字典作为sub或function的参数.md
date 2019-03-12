@@ -13,13 +13,13 @@ Simplified example:
     `MsgBox dict.Count`<br/>
 `End Sub`<br/>
 
-方法二：
-Sub aaa(dict As Object)<br/>
-Set dict = CreateObject("Scripting.Dictionary")<br/>
-...<br/>
-process dict<br/> 
-End Sub<br/>
+方法二：<br/>
+> Sub aaa(dict As Object)<br/>
+> Set dict = CreateObject("Scripting.Dictionary")<br/>
+> ...<br/>
+> process dict<br/> 
+> End Sub<br/>
 
-Sub process(dict As Object)<br/>
-    MsgBox dict.Count<br/>
-End Sub<br/>
+> Sub process(dict As Object)<br/>
+>     MsgBox dict.Count<br/>
+> End Sub<br/>
