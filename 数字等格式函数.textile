@@ -1,4 +1,5 @@
 https://www.cnblogs.com/zhengyuxin/articles/1932724.html
+
 Format(值,格式（可选参数))
 一、数字格式：
 1、General Number：普通数字，可以用来去掉千位分隔号和无效 0 。
