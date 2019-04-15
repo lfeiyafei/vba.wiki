@@ -1,7 +1,7 @@
 https://www.cnblogs.com/zhengyuxin/articles/1932724.html
 
 实际案例：
-ThisWorkbook.Sheets("mail").Range("D7:E" & 7 + RowNum - 2).NumberFormat = "Standard"
+ThisWorkbook.Sheets("mail").Range("D7:E" & 7 + RowNum - 2).NumberFormat = "0.00"
 
 
 Format(值,格式（可选参数))
